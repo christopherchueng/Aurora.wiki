@@ -17,3 +17,7 @@
   * `POST /api/comments` - Create a comment
   * `PATCH /api/comments/:commentId` - Edit a specific
   * `DELETE /api/comments/:commentId` - Delete a specific comment
+
+## `Likes`
+  * `POST /api/tracks/:trackId/likes` - Add a reaction
+  * `DELETE /api/tracks/:trackId/likes` - Delete a reaction
