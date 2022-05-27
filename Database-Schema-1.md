@@ -1,0 +1,40 @@
+# **`Users`** 
+***
+| Column Name   | Data Type     | Details       |
+| ------------- | ------------- | ------------- |
+| id            | INT           | not null, Primary Key  | 
+| username      | STRING        | not null, unique  |
+| Email         | STRING        | not null, unique  |
+| hashedPassword| VARCHAR       | not null      |
+| createdAt     | TIMESTAMP     | not null      |
+| updatedAt     | TIMESTAMP     | not null      |
+
+# **`Tracks`** 
+***
+| Column Name   | Data Type     | Details       |
+| ------------- | ------------- | ------------- |
+| id            | INT           | not null, Primary Key  | 
+| title         | STRING(100)   | not null      |
+| description   | STRING        |               |
+| genre         | STRING        |               |
+| trackPath     | STRING        | not null      |
+| imagePath     | STRING        |               |
+| user_id       | INT           | not null, Foreign Key  |
+| createdAt     | TIMESTAMP     | not null      |
+| updatedAt     | TIMESTAMP     | not null      |
+
+# **`Comments`** 
+***
+| Column Name   | Data Type     | Details       |
+| ------------- | ------------- | ------------- |
+| id            | INT           | not null, Primary Key  | 
+| message       | STRING(280)   | not null      |
+| trackId       | INT           | not null, Foreign Key  |
+| userId        | INT           | not null, Foreign Key  |
+| createdAt     | TIMESTAMP     | not null      |
+| updatedAt     | TIMESTAMP     | not null      |
+
+# **`Diagram`**
+![Aurora Database Schema](https://user-images.githubusercontent.com/78316838/170612784-ba375d9b-91d2-435b-8003-e8b4367e0079.png)
+
+
