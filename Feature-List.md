@@ -20,7 +20,7 @@
 # **`Reactions`**
 * Signed in users will be able to choose a selection of reactions that best suits their feelings when listening to a song
 * Signed in users will be able to remove their reaction from a song
-* Users will be able to see all the reactions received on a specific song.
+* Users will be able to see all the reactions received on a specific song
 
 # `Playlists`
 * Signed in users will be able to create a new playlist that has a collection of songs
@@ -34,8 +34,8 @@
 
 # `BONUS`
 ## `Wave Forms`
-  * Users will be able to see songs in the form of a waveform, enhancing the user experience and overall aesthetic.
+  * Users will be able to see songs in the form of a waveform, enhancing the user experience and overall aesthetic
 
 ## `User Pages`
   * Users will be able to look up user profiles
-  * Signed in users will have their own user profile, all in which they can read and update their profile.
+  * Signed in users will have their own user profile, all in which they can read and update their profile
