@@ -9,7 +9,15 @@
 * Signed in users will be able to delete a song that they have posted
   * When a song is deleted, the page will re-render to the home page
 
-# **`REQUIRED: Reactions`**
+# `REQUIRED: Comments`
+* Signed in users will be able to add a new comment to a song
+* Signed in users will be able to edit their own comments on a song
+  * A user will be able to hover over their own comment and see an edit button to indicate that they can edit their comment.
+* Users will be able to see comments on a song
+* Signed in users will be able to delete their own comments on a song
+    * A user will be able to hover over their own comment and see a delete button to indicate that they can delete their comment.
+
+# **`Reactions`**
 * Signed in users will be able to choose a selection of reactions that best suits their feelings when listening to a song
 * Signed in users will be able to remove their reaction from a song
 * Users will be able to see all the reactions received on a specific song.
@@ -23,14 +31,6 @@
   * Songs can be removed from a playlist if a user is in the playlist and clicks the edit button.
 * Users will be able to see playlists created by different users
 * Signed in users will be able to delete an entire playlist, which will also delete all the songs in that playlist
-
-# `Comments`
-* Signed in users will be able to add a new comment to a song
-* Signed in users will be able to edit their own comments on a song
-  * A user will be able to hover over their own comment and see an edit button to indicate that they can edit their comment.
-* Users will be able to see comments on a song
-* Signed in users will be able to delete their own comments on a song
-    * A user will be able to hover over their own comment and see a delete button to indicate that they can delete their comment.
 
 # `BONUS`
 ## `Wave Forms`
