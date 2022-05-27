@@ -1,13 +1,19 @@
-# Frontend Routes under construction...
+Frontend Routes under construction...
 
-# `Login`
-* GET /login
-* POST /login
+# `/discover (Home page)`
+* NavBar
+* Music Bar
 
-# `Sign Up`
-* GET /signup
-* POST /signup
+# `/tracks/:trackId`
+* NavBar
+* Music Bar
+* CommentForm
 
-# `Songs`
-* GET /songs
-* POST /songs
+# `/upload`
+* NavBar
+* UploadForm
+* Music Bar
+
+# `Modals`
+* Signup
+* Login
