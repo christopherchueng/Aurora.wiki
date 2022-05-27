@@ -9,7 +9,7 @@
 
 ## `Tracks`
   * `GET /api/tracks/:trackId` - Reads a single track
-  * `POST /api/tracks/` - Upload a new track
+  * `POST /api/tracks` - Upload a new track
   * `PATCH /api/tracks/:trackId` - Edit a specific track
   * `DELETE /api/tracks/:trackId` - Delete a specific track
 
