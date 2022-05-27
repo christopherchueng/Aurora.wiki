@@ -45,6 +45,7 @@
 | updatedAt     | TIMESTAMP     | not null      |
 
 # **`Diagram`**
-![Aurora Database Schema](https://user-images.githubusercontent.com/78316838/170738631-d14ff8d6-2664-446c-a849-759b64ffda88.png)
+![Aurora Database Schema](https://user-images.githubusercontent.com/78316838/170738999-72bcfd83-71e0-4922-8dd1-872fce3cfdc1.png)
+
 
 
