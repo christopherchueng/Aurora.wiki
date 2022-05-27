@@ -4,7 +4,7 @@
 | ------------- | ------------- | ------------- |
 | id            | INT           | not null, Primary Key  | 
 | username      | STRING        | not null, unique  |
-| Email         | STRING        | not null, unique  |
+| email         | STRING        | not null, unique  |
 | hashedPassword| VARCHAR       | not null      |
 | createdAt     | TIMESTAMP     | not null      |
 | updatedAt     | TIMESTAMP     | not null      |
@@ -15,7 +15,7 @@
 | ------------- | ------------- | ------------- |
 | id            | INT           | not null, Primary Key  | 
 | title         | STRING(100)   | not null      |
-| description   | STRING        |               |
+| description   | TEXT          |               |
 | genre         | STRING        |               |
 | trackPath     | STRING        | not null      |
 | imagePath     | STRING        |               |
@@ -34,7 +34,17 @@
 | createdAt     | TIMESTAMP     | not null      |
 | updatedAt     | TIMESTAMP     | not null      |
 
+# **`Likes`** 
+***
+| Column Name   | Data Type     | Details       |
+| ------------- | ------------- | ------------- |
+| id            | INT           | not null, Primary Key  | 
+| trackId       | INT           | not null, Foreign Key  |
+| userId        | INT           | not null, Foreign Key  |
+| createdAt     | TIMESTAMP     | not null      |
+| updatedAt     | TIMESTAMP     | not null      |
+
 # **`Diagram`**
-![Aurora Database Schema](https://user-images.githubusercontent.com/78316838/170612784-ba375d9b-91d2-435b-8003-e8b4367e0079.png)
+![Aurora Database Schema](https://user-images.githubusercontent.com/78316838/170738631-d14ff8d6-2664-446c-a849-759b64ffda88.png)
 
 
