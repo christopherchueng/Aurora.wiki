@@ -8,6 +8,7 @@ Frontend Routes under construction...
 * NavBar
 * Music Bar
 * CommentForm
+* LikeForm
 
 # `/upload`
 * NavBar
