@@ -19,7 +19,7 @@
 | genre         | STRING        |               |
 | trackPath     | STRING        | not null      |
 | imagePath     | STRING        |               |
-| user_id       | INT           | not null, Foreign Key  |
+| userId        | INT           | not null, Foreign Key  |
 | createdAt     | TIMESTAMP     | not null      |
 | updatedAt     | TIMESTAMP     | not null      |
 
