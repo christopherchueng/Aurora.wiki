@@ -16,7 +16,7 @@
 | id            | INT           | not null, Primary Key  | 
 | title         | STRING(100)   | not null      |
 | description   | TEXT          |               |
-| genre         | STRING        |               |
+| genre         | STRING        | not null      |
 | trackPath     | STRING        | not null      |
 | imagePath     | STRING        |               |
 | userId        | INT           | not null, Foreign Key  |
