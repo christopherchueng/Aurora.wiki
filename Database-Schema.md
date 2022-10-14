@@ -65,6 +65,7 @@
 | updatedAt     | TIMESTAMP     | not null      |
 
 # **`Diagram`**
-<img width="975" alt="Screen Shot 2022-10-14 at 4 29 08 PM" src="https://user-images.githubusercontent.com/78316838/195938243-a0928109-1c20-4de0-8eac-627148d13cf1.png">
+<img width="1125" alt="Screen Shot 2022-10-14 at 4 36 18 PM" src="https://user-images.githubusercontent.com/78316838/195939082-1154e147-8568-4cbf-b86e-00c54ce223e8.png">
+
 
 
