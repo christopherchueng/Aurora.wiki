@@ -9,6 +9,26 @@
 | createdAt     | TIMESTAMP     | not null      |
 | updatedAt     | TIMESTAMP     | not null      |
 
+# **`Playlists`** 
+***
+| Column Name   | Data Type     | Details       |
+| ------------- | ------------- | ------------- |
+| id            | INT           | not null, Primary Key  | 
+| name          | STRING        | not null, unique  |
+| userId        | INT           | not null, Foreign Key  |
+| createdAt     | TIMESTAMP     | not null      |
+| updatedAt     | TIMESTAMP     | not null      |
+
+# **`Playlist Tracks`** 
+***
+| Column Name   | Data Type     | Details       |
+| ------------- | ------------- | ------------- |
+| id            | INT           | not null, Primary Key  | 
+| playlistId    | INT           | not null, Foreign Key  |
+| userId        | INT           | not null, Foreign Key  |
+| createdAt     | TIMESTAMP     | not null      |
+| updatedAt     | TIMESTAMP     | not null      |
+
 # **`Tracks`** 
 ***
 | Column Name   | Data Type     | Details       |
@@ -45,5 +65,6 @@
 | updatedAt     | TIMESTAMP     | not null      |
 
 # **`Diagram`**
-![Aurora Database Schema](https://user-images.githubusercontent.com/78316838/170834968-595bb967-a7eb-49af-b7ad-8e95ca58ec3a.png)
+<img width="975" alt="Screen Shot 2022-10-14 at 4 29 08 PM" src="https://user-images.githubusercontent.com/78316838/195938243-a0928109-1c20-4de0-8eac-627148d13cf1.png">
+
 
